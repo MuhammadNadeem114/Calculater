@@ -1,0 +1,11 @@
+*{
+	padding: 0;
+	margin: 0;
+	transition: all 0.5s ease;
+	overflow-x: hidden;
+}
+.header{
+	background-color: black;
+	color: white;
+	height: 40vh;
+}
